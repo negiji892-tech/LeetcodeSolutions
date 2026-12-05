@@ -32,6 +32,7 @@
 | [0088-merge-sorted-array](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0088-merge-sorted-array) |
 | [0283-move-zeroes](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0485-max-consecutive-ones) |
+| [0704-binary-search](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0704-binary-search) |
 | [1480-running-sum-of-1d-array](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/1480-running-sum-of-1d-array) |
 ## Sorting
 |  |
@@ -71,4 +72,8 @@
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0148-sort-list) |
+## Binary Search
+|  |
+| ------- |
+| [0704-binary-search](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0704-binary-search) |
 <!---LeetCode Topics End-->
