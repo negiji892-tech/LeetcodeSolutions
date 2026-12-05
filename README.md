@@ -29,6 +29,7 @@
 ## Array
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0035-search-insert-position) |
 | [0088-merge-sorted-array](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0088-merge-sorted-array) |
 | [0283-move-zeroes](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0485-max-consecutive-ones) |
@@ -75,5 +76,6 @@
 ## Binary Search
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0035-search-insert-position) |
 | [0704-binary-search](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0704-binary-search) |
 <!---LeetCode Topics End-->
