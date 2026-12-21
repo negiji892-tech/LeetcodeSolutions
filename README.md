@@ -32,6 +32,7 @@
 | [0033-search-in-rotated-sorted-array](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0035-search-insert-position) |
+| [0081-search-in-rotated-sorted-array-ii](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0088-merge-sorted-array) |
 | [0283-move-zeroes](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0485-max-consecutive-ones) |
@@ -82,6 +83,7 @@
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0069-sqrtx) |
+| [0081-search-in-rotated-sorted-array-ii](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0278-first-bad-version](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0278-first-bad-version) |
 | [0367-valid-perfect-square](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0367-valid-perfect-square) |
 | [0374-guess-number-higher-or-lower](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0374-guess-number-higher-or-lower) |
