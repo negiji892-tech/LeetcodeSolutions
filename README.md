@@ -40,6 +40,7 @@
 | [0283-move-zeroes](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0485-max-consecutive-ones) |
 | [0704-binary-search](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0704-binary-search) |
+| [0875-koko-eating-bananas](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0875-koko-eating-bananas) |
 | [1480-running-sum-of-1d-array](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/1480-running-sum-of-1d-array) |
 ## Sorting
 |  |
@@ -91,6 +92,7 @@
 | [0367-valid-perfect-square](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0367-valid-perfect-square) |
 | [0374-guess-number-higher-or-lower](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0374-guess-number-higher-or-lower) |
 | [0704-binary-search](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0704-binary-search) |
+| [0875-koko-eating-bananas](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0875-koko-eating-bananas) |
 ## Math
 |  |
 | ------- |
