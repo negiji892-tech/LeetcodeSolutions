@@ -92,6 +92,7 @@
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0069-sqrtx) |
+| [0172-factorial-trailing-zeroes](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0172-factorial-trailing-zeroes) |
 | [0367-valid-perfect-square](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0367-valid-perfect-square) |
 ## Newton's Method
 |  |
