@@ -36,6 +36,7 @@
 | [0035-search-insert-position](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0035-search-insert-position) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0088-merge-sorted-array) |
+| [0152-maximum-product-subarray](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0152-maximum-product-subarray) |
 | [0283-move-zeroes](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0485-max-consecutive-ones) |
 | [0704-binary-search](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0704-binary-search) |
@@ -105,4 +106,8 @@
 | ------- |
 | [0278-first-bad-version](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0278-first-bad-version) |
 | [0374-guess-number-higher-or-lower](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0374-guess-number-higher-or-lower) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0152-maximum-product-subarray](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0152-maximum-product-subarray) |
 <!---LeetCode Topics End-->
