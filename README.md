@@ -18,6 +18,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0011-container-with-most-water) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
@@ -30,6 +31,7 @@
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0011-container-with-most-water) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0033-search-in-rotated-sorted-array](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
@@ -112,4 +114,8 @@
 |  |
 | ------- |
 | [0152-maximum-product-subarray](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0152-maximum-product-subarray) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
