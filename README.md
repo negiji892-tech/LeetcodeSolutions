@@ -39,6 +39,7 @@
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0088-merge-sorted-array) |
 | [0152-maximum-product-subarray](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0152-maximum-product-subarray) |
+| [0268-missing-number](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0485-max-consecutive-ones) |
 | [0704-binary-search](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0704-binary-search) |
@@ -49,6 +50,7 @@
 | ------- |
 | [0088-merge-sorted-array](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0088-merge-sorted-array) |
 | [0148-sort-list](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0148-sort-list) |
+| [0268-missing-number](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0268-missing-number) |
 ## String
 |  |
 | ------- |
@@ -90,6 +92,7 @@
 | [0035-search-insert-position](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0069-sqrtx) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0081-search-in-rotated-sorted-array-ii) |
+| [0268-missing-number](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0268-missing-number) |
 | [0278-first-bad-version](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0278-first-bad-version) |
 | [0367-valid-perfect-square](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0367-valid-perfect-square) |
 | [0374-guess-number-higher-or-lower](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0374-guess-number-higher-or-lower) |
@@ -100,6 +103,7 @@
 | ------- |
 | [0069-sqrtx](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0069-sqrtx) |
 | [0172-factorial-trailing-zeroes](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0172-factorial-trailing-zeroes) |
+| [0268-missing-number](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0268-missing-number) |
 | [0367-valid-perfect-square](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0367-valid-perfect-square) |
 ## Newton's Method
 |  |
@@ -118,4 +122,12 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0011-container-with-most-water) |
+## Hash Table
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0268-missing-number) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
