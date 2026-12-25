@@ -39,6 +39,7 @@
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0088-merge-sorted-array) |
 | [0152-maximum-product-subarray](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0152-maximum-product-subarray) |
+| [0217-contains-duplicate](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0485-max-consecutive-ones) |
@@ -50,6 +51,7 @@
 | ------- |
 | [0088-merge-sorted-array](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0088-merge-sorted-array) |
 | [0148-sort-list](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0148-sort-list) |
+| [0217-contains-duplicate](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0268-missing-number) |
 ## String
 |  |
@@ -125,6 +127,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0217-contains-duplicate](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0268-missing-number) |
 ## Bit Manipulation
 |  |
