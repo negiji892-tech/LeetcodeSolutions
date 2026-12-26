@@ -31,6 +31,7 @@
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0011-container-with-most-water) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0033-search-in-rotated-sorted-array](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0033-search-in-rotated-sorted-array) |
@@ -131,6 +132,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0001-two-sum) |
 | [0217-contains-duplicate](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0268-missing-number) |
