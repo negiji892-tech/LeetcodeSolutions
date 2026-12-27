@@ -67,6 +67,7 @@
 | [0020-valid-parentheses](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0125-valid-palindrome) |
 | [0389-find-the-difference](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0389-find-the-difference) |
+| [3894-traffic-signal-color](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/3894-traffic-signal-color) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -117,6 +118,7 @@
 | [0172-factorial-trailing-zeroes](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0172-factorial-trailing-zeroes) |
 | [0268-missing-number](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0268-missing-number) |
 | [0367-valid-perfect-square](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0367-valid-perfect-square) |
+| [3894-traffic-signal-color](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/3894-traffic-signal-color) |
 ## Newton's Method
 |  |
 | ------- |
@@ -176,4 +178,8 @@
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0075-sort-colors) |
+## Simulation
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
