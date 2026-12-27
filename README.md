@@ -60,11 +60,13 @@
 | [0217-contains-duplicate](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0347-top-k-frequent-elements) |
+| [0389-find-the-difference](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0389-find-the-difference) |
 ## String
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0125-valid-palindrome) |
+| [0389-find-the-difference](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0389-find-the-difference) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -140,10 +142,12 @@
 | [0219-contains-duplicate-ii](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0347-top-k-frequent-elements) |
+| [0389-find-the-difference](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0389-find-the-difference) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0268-missing-number) |
+| [0389-find-the-difference](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0389-find-the-difference) |
 ## Sliding Window
 |  |
 | ------- |
