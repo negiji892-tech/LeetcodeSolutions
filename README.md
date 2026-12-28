@@ -42,6 +42,7 @@
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0088-merge-sorted-array) |
 | [0152-maximum-product-subarray](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0152-maximum-product-subarray) |
+| [0169-majority-element](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0268-missing-number) |
@@ -57,6 +58,7 @@
 | [0075-sort-colors](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0088-merge-sorted-array) |
 | [0148-sort-list](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0148-sort-list) |
+| [0169-majority-element](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0347-top-k-frequent-elements) |
@@ -92,6 +94,7 @@
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0148-sort-list) |
+| [0169-majority-element](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0347-top-k-frequent-elements) |
 ## Merge Sort
 |  |
@@ -140,6 +143,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0001-two-sum) |
+| [0169-majority-element](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0268-missing-number) |
@@ -165,6 +169,7 @@
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0347-top-k-frequent-elements) |
 ## Quickselect
 |  |
@@ -182,4 +187,8 @@
 |  |
 | ------- |
 | [3894-traffic-signal-color](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/3894-traffic-signal-color) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
