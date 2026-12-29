@@ -38,6 +38,7 @@
 | [0033-search-in-rotated-sorted-array](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0035-search-insert-position) |
+| [0051-n-queens](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0051-n-queens) |
 | [0075-sort-colors](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0075-sort-colors) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0088-merge-sorted-array) |
@@ -191,4 +192,12 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0169-majority-element) |
+## Backtracking
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0051-n-queens) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
