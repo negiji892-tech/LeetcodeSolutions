@@ -53,6 +53,7 @@
 | [0704-binary-search](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0875-koko-eating-bananas) |
 | [1480-running-sum-of-1d-array](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/1480-running-sum-of-1d-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Sorting
 |  |
 | ------- |
@@ -70,6 +71,7 @@
 | [0020-valid-parentheses](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0125-valid-palindrome) |
 | [0389-find-the-difference](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0389-find-the-difference) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3894-traffic-signal-color](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/3894-traffic-signal-color) |
 ## Prefix Sum
 |  |
@@ -150,6 +152,7 @@
 | [0268-missing-number](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0347-top-k-frequent-elements) |
 | [0389-find-the-difference](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0389-find-the-difference) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -172,6 +175,7 @@
 | ------- |
 | [0169-majority-element](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0347-top-k-frequent-elements) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Quickselect
 |  |
 | ------- |
