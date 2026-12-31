@@ -120,6 +120,7 @@
 ## Math
 |  |
 | ------- |
+| [0007-reverse-integer](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0007-reverse-integer) |
 | [0069-sqrtx](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0069-sqrtx) |
 | [0172-factorial-trailing-zeroes](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0172-factorial-trailing-zeroes) |
 | [0268-missing-number](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0268-missing-number) |
