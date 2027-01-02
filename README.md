@@ -27,6 +27,7 @@
 | [0088-merge-sorted-array](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0125-valid-palindrome) |
 | [0148-sort-list](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0148-sort-list) |
+| [0202-happy-number](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0202-happy-number) |
 | [0234-palindrome-linked-list](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0283-move-zeroes) |
 | [0876-middle-of-the-linked-list](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0876-middle-of-the-linked-list) |
@@ -126,6 +127,7 @@
 | [0007-reverse-integer](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0007-reverse-integer) |
 | [0069-sqrtx](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0069-sqrtx) |
 | [0172-factorial-trailing-zeroes](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0172-factorial-trailing-zeroes) |
+| [0202-happy-number](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0268-missing-number) |
 | [0367-valid-perfect-square](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0367-valid-perfect-square) |
 | [3894-traffic-signal-color](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/3894-traffic-signal-color) |
@@ -151,6 +153,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0169-majority-element) |
+| [0202-happy-number](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0268-missing-number) |
@@ -208,4 +211,8 @@
 |  |
 | ------- |
 | [0051-n-queens](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0051-n-queens) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/negiji892-tech/LeetcodeSolutions/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
